@@ -8,3 +8,4 @@
   * [split](split)
   * [write](write)
   * [version](version)
+  * [Dynamic Variables](Dynamic-Variables)
