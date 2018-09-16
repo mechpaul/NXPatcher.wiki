@@ -11,7 +11,7 @@
   * [Dynamic Variables](Dynamic-Variables)
   * [Example INI File](Example-INI-File)
 * [Troubleshooting](Troubleshooting)
-* [Patch File Format](Patch-File-Format)
+* [Patch Format](Patch-Format)
   * [Header](Header)
   * [Checksum](Checksum)
   * [File Block](File-Block)
