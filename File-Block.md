@@ -28,7 +28,8 @@ do {
           //Add checkByte to the end of fileName
   }
 
-}while((zlibBlock - zlibBlockPtr) < unpackedLenZlibBlock); //Basically, continue parsing file blocks until the final offset is reached.
+}while((zlibBlock - zlibBlockPtr) < unpackedLenZlibBlock); 
+//Basically, continue parsing file blocks until the final offset is reached.
 ```
 
 The fileBlock always starts with a file name and then a check byte which states what to do with that file name.
