@@ -3,3 +3,4 @@
 * [Subcommands](Subcommands)
 * [INI File](INI-File)
   * [fileassociations](fileassociations)
+  * [read](read)
