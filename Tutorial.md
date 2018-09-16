@@ -1,4 +1,3 @@
-Tutorial: How to patch your game
 Time to completion: 5-10 minutes
 
 How to do it:
