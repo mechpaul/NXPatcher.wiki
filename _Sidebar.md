@@ -1,2 +1,2 @@
-* [Home](..)
-* [INI File](../INI-File)
+* [Home](Home)
+* [INI File](INI-File)
