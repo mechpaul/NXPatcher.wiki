@@ -9,3 +9,4 @@
   * [write](write)
   * [version](version)
   * [Dynamic Variables](Dynamic-Variables)
+  * [Example INI File](Example-INI-File)
