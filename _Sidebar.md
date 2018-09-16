@@ -5,3 +5,4 @@
   * [fileassociations](fileassociations)
   * [read](read)
   * [hijack](hijack)
+  * [split](split)
