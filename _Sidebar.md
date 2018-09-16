@@ -6,3 +6,4 @@
   * [read](read)
   * [hijack](hijack)
   * [split](split)
+  * [write](write)
