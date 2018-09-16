@@ -1,3 +1,4 @@
+```
 [fileassociations]  
 patch = read  
 exe = split  
@@ -39,3 +40,4 @@ ifautorun = 1
 
 [version]  
 ifallwzfiles = 1  
+```
