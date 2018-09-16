@@ -1,4 +1,5 @@
 * [Home](Home)
 * [Introductory Tutorial](Introductory-Tutorial)
+* [Subcommands](Subcommands)
 * [INI File](INI-File)
   * [fileassociations](fileassociations)
