@@ -1,5 +1,7 @@
 Time to completion: 5-10 minutes
 
+Download the latest release [here](https://github.com/mechpaul/NXPatcher/releases).
+
 How to do it:
 1. Unpack the zip file to your Maplestory directory.
 2. Download the desired patch file to your Maplestory directory.
