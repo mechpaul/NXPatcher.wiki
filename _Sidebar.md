@@ -7,3 +7,4 @@
   * [hijack](hijack)
   * [split](split)
   * [write](write)
+  * [version](version)
